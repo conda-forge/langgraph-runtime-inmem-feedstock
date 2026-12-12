@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: 0.34.1
+  version: "0.39.1"
 
 package:
   name: langgraph-runtime-inmem
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langgraph-runtime-inmem/langgraph_runtime_inmem-${{ version }}.tar.gz
-  sha256: 0e0c83a0bb160e99d217c0813cb46d42da50e4b6b366b4a8ce4adb448397e31a
+  sha256: e8808b635b3163cddcc00f6780dc30f17745756750515691b29f1af37bfbdcfb
 
 build:
   number: 0
