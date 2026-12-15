@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.39.0"
+  version: "0.39.1"
 
 package:
   name: langgraph-runtime-inmem
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langgraph-runtime-inmem/langgraph_runtime_inmem-${{ version }}.tar.gz
-  sha256: 9e7597e0582ac292f0a7962790496c4167673eb674bd0e65f9973f18317b5e4c
+  sha256: e8808b635b3163cddcc00f6780dc30f17745756750515691b29f1af37bfbdcfb
 
 build:
   number: 0
@@ -30,6 +30,7 @@ requirements:
     # JsonPlusSerializer needs Reviver(allowed_objects=...) (>=1.2.5)
     - langchain-core >=1.2.5
     - langgraph >=0.4.10,<2
+    - langgraph-api
     - sse-starlette >=2
     - starlette >=1.3.1
     - structlog >23
